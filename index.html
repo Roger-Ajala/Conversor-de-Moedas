@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversor de Moedas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>💱 Conversor</h1>
+
+  <input id="valor" type="number" placeholder="Valor">
+
+  <div class="row">
+    <select id="de">
+  <option>USD</option>
+  <option>BRL</option>
+  <option>EUR</option>
+  <option>GBP</option>
+  <option>JPY</option>
+  <option>CAD</option>
+  <option>AUD</option>
+</select>
+
+<select id="para">
+  <option>BRL</option>
+  <option>USD</option>
+  <option>EUR</option>
+  <option>GBP</option>
+  <option>JPY</option>
+  <option>CAD</option>
+  <option>AUD</option>
+</select>
+  </div>
+
+  <button onclick="inverter()">🔄</button>
+
+  <button onclick="converter()">Converter</button>
+
+  <h2 id="resultado"></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
